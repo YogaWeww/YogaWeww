@@ -44,15 +44,6 @@ A cross-platform ecosystem designed to streamline food catering operations, orde
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=YogaWeww&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Yoga's GitHub Stats" height="180px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YogaWeww&layout=compact&theme=radical" alt="Most Used Languages" height="180px"/>
-</p>
-
----
-
 ### 📬 Connect with Me
 - 💼 LinkedIn: linkedin.com/in/aditya-prasetyo-yogatama-16702a17b
 - 📧 Email: yogathok51@gmail.com
